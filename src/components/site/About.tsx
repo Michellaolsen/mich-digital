@@ -32,7 +32,7 @@ export function About() {
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground">
             <p>Jeg er 32 år, mor til snart tre og kæreste med den dejligste mand, som jeg er i gang med at bygge nyt hus med i Solrød. Og så er jeg ret vild med at skabe digitale oplevelser, der gør en forskel.</p>
             <p>Jeg har en bachelor i digital konceptudvikling og en kandidat i Digital Design og Interaktive Teknologier fra IT-Universitetet i København, hvor jeg har specialiseret mig i UX.</p>
-            <p>Men min interesse for design stopper ikke ved eksamensbeviserne. Ud over projekter for blandt andre PwC og Novo Nordisk har jeg hundredvis af private projekter i bagagen, fordi jeg simpelthen ikke kan lade være med at få idéer, eksperimentere og skabe nye ting.</p>
+            <p>Men min interesse for design stopper ikke ved eksamensbeviserne. Ud over projekter for blandt andre PwC, Novo Nordisk og Ørsted har jeg hundredvis af private projekter i bagagen, fordi jeg simpelthen ikke kan lade være med at få idéer, eksperimentere og skabe nye ting.</p>
             <p>Jeg arbejder personligt, lokalt og med hjertet.</p>
           </div>
           <ul className="mt-8 flex flex-wrap gap-3">
